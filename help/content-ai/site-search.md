@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: fb7ec4db1f4d90acc88b594de4c3e4ca720be2df
-workflow-type: ht
-source-wordcount: '1458'
+source-git-commit: 35b7b1df6d1a050979dd0f79429540cb054ef32e
+workflow-type: tm+mt
+source-wordcount: '1437'
 ht-degree: 100%
 ---
 
@@ -98,7 +98,7 @@ Es gibt zwei Komponenten, mit denen eine Suchfunktion auf einer Seite eingebunde
 
 | | Schnellsuche (v3) mit semantischer Suche | Content-KI-Suche für AEM |
 | --- | --- | --- |
-| Foundation | Vorhandene Kernkomponente „Schnellsuche“, aktualisiert auf Version 3 | Neue, eigenständige Komponente – ruft die Content-KI-APIs direkt auf |
+| Fundament | Vorhandene Kernkomponente „Schnellsuche“, aktualisiert auf Version 3 | Neue, eigenständige Komponente – ruft die Content-KI-APIs direkt auf |
 | Inhaltsquelle | Vorhandener Website-Inhalt, bereits in einem Index, für semantischen Abgleich angereichert | Eine Content-KI-Quelle (Schritt 1a oder 1b) |
 | Generative Antwort | Nein – verbessert nur die Übereinstimmungsqualität der vorhandenen Ergebnisliste | Ja – optionale KI-generierte Zusammenfassung mit Quellen und Haftungsausschluss |
 | Am besten geeignet | Website, bei denen bereits die Schnellsuche verwendet wird und die ein leichteres, inkrementelles Upgrade wünschen | Die vorgeschlagene Komponente für die gesamte Palette der Content-KI-Funktionen – semantische Suche, generative Suche und Suche in natürlicher Sprache (NLS) |
@@ -124,9 +124,6 @@ Die Content-KI-Suche für AEM ist eine Kernkomponente von [!DNL AEM], mit der Be
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497308)
 
->[!NOTE]
->
->Generative Suchfunktionen werden separat über eine KI-SKU erworben. Wenden Sie sich an Ihre Adobe-Vertriebsmitarbeitenden, um diese für Ihr Konto zu aktivieren.
 
 ### Voraussetzungen {#gensearch-prerequisites}
 
